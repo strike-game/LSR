@@ -1,0 +1,30 @@
+{
+  "model": {
+    "block_type": "lsr",
+    "d_model": 128,
+    "n_layers": 4,
+    "n_heads": 4,
+    "d_ff": 256,
+    "dropout": 0.05,
+    "memory_slots": 256,
+    "k_read": 8,
+    "k_write": 2,
+    "init_gate_bias": -4.0
+  },
+  "task": {
+    "context_length": 512,
+    "vocab_size": 64,
+    "num_values": 16,
+    "num_needles": 1
+  },
+  "training": {
+    "seed": 42,
+    "steps": 300,
+    "train_samples": 1024,
+    "val_samples": 512,
+    "batch_size": 8,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "log_every": 50
+  }
+}
