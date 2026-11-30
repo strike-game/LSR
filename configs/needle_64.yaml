@@ -1,0 +1,27 @@
+model:
+  block_type: lsr
+  d_model: 64
+  n_layers: 2
+  n_heads: 2
+  d_ff: 128
+  dropout: 0.0
+  memory_slots: 16
+  k_read: 4
+  k_write: 1
+  init_gate_bias: -4.0
+
+task:
+  context_length: 64
+  vocab_size: 64
+  num_values: 16
+  num_needles: 1
+
+training:
+  seed: 42
+  steps: 300
+  train_samples: 512
+  val_samples: 256
+  batch_size: 32
+  lr: 0.001
+  weight_decay: 0.01
+  log_every: 50
