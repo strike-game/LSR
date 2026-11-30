@@ -1,1 +1,2 @@
 step,loss,train_accuracy,val_accuracy,gate_mean,tokens_per_sec
+1,4.130633354187012,0.0,0.060546875,,26497.801148297516
